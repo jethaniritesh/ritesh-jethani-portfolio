@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- **Static only.** The site must build to plain static files for GitHub Pages (`bun run build:static` → `dist/client`). No server functions, server routes, databases, auth or paid services. Why: the owner hosts it for free on GitHub Pages.
+- **Content lives in `src/data/*.ts`.** Components read from these files; never hard-code portfolio content in components. Why: the owner updates the site by editing data files only.
+- **Public file paths go through `withBase()`** (`src/lib/paths.ts`). Why: keeps assets working under a configurable base URL.
+- **Every `<Link>` target must be prerenderable.** Static export discovers pages by crawling links; a route reached only by code needs an entry in `pages` in `vite.config.ts`.
