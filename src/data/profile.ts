@@ -18,9 +18,12 @@ export const profile = {
   initials: "RJ",
   title: "MIS Executive | Data Analyst | Excel & Power BI Developer",
   heroRoles: ["MIS Executive | Data Analyst", "Excel & Power BI Dashboard Developer"],
-  tagline: "Transforming Business Data into Meaningful Insights.",
+  tagline: "",
   intro:
-    "I help businesses transform raw data into interactive dashboards, meaningful reports, and actionable insights.",
+    "I specialise in handling large datasets with 50,000+ rows and 23+ columns, 
+  transforming raw data into meaningful business insights through advanced Excel analysis, 
+  interactive dashboards, charts, graphs, and KPI cards. My focus is on simplifying complex data, 
+  improving operational visibility, and supporting informed, data-driven business decisions.",
 
   /** The address the site is published at. Used for search engines and link previews. */
   siteUrl: "https://jethaniritesh.github.io",
