@@ -91,16 +91,6 @@ function Index() {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-pretty sm:text-lg">
               {profile.intro}
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Link to="/portfolio" className={btn()}>
-                View Portfolio
-                <ArrowRight aria-hidden="true" />
-              </Link>
-              <ResumeButton />
-              <Link to="/contact" className={btn({ variant: "outline" })}>
-                <Mail aria-hidden="true" />
-                Contact Me
-              </Link>
             </div>
           </div>
           <Portrait />
