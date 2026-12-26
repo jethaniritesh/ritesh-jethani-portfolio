@@ -62,13 +62,20 @@ export const profile = {
 
   /** Verified achievements shown on the home and experience pages. */
   achievements: [
-    { value: "15+", label: "Daily MIS reports" },
-    { value: "25+", label: "Ad-hoc reports" },
-    { value: "8+", label: "Aging reports" },
-    { value: "15%", label: "Improvement in receivables management" },
-    { value: "9%", label: "Improvement in dispatch routing efficiency" },
-  ],
-
+  {
+    value: "15+",
+    label: "Prepared 15+ daily MIS reports covering attendance, order bookings, dispatch, production, packing, and inventory to support operational tracking and management decisions."
+  },
+  {
+    value: "25+",
+    label: "Prepared 25+ ad-hoc reports, including legal case summaries, SKU analysis, campaign performance, trend analysis, and breakdown reports to support business insights and decision-making."
+  },
+  {
+    value: "12+",
+    label: "Prepared 12+ aging and financial reports covering collections, investments, and cash flow to monitor outstanding balances and support financial analysis."
+  }
+],
+  
   email: "your.email@example.com",
 
   /** Replace the placeholder URLs with your real profile links. */
