@@ -91,11 +91,14 @@ function Index() {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-pretty sm:text-lg">
               {profile.intro}
             </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <ResumeButton />
             </div>
-          </div>
-          <Portrait />
-        </div>
-      </section>
+
+            </div>
+            <Portrait />
+            </div>
+            </section>
 
       {/* ACHIEVEMENTS */}
       <section aria-label="Key achievements" className="bg-navy py-10 sm:py-12">
