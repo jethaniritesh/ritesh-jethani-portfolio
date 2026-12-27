@@ -46,7 +46,6 @@ export const profile = {
   },
 
   about: [
-    about: [
   "My journey into MIS and Data Analytics wasn't a straightforward one. Coming from a non-technical background, entering the world of data was challenging. I started with curiosity, faced the difficulties of learning new concepts, and gradually developed my skills through continuous practice, self-learning, and real-world experience.",
 
   "What began as a challenge became a passion. From preparing daily MIS reports and analysing business performance to handling large datasets and building interactive dashboards, every experience has taught me something valuable.",
