@@ -58,7 +58,15 @@ export const profile = {
 
   "My belief is simple: Your background doesn't define your future; your willingness to learn, adapt, and grow does."
   ],
-
+aboutHighlights: [
+  "Advanced Excel",
+  "Power BI",
+  "Data Analysis",
+  "MIS Reporting",
+  "KPI Tracking",
+  "Dashboard Development",
+  "Business Performance Analysis",
+],  
   /** Verified achievements shown on the home and experience pages. */
   achievements: [
   {
