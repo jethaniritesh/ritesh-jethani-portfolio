@@ -46,18 +46,18 @@ export const profile = {
   },
 
   about: [
-    "I am an MIS and reporting professional with hands-on experience turning day-to-day business data into clear reports and dashboards that teams can act on.",
-    "My work spans MIS reporting, KPI tracking and business performance analysis, using Advanced Excel and Power BI to build dashboards that make numbers easy to read and decisions easier to take.",
-  ],
+    about: [
+  "My journey into MIS and Data Analytics wasn't a straightforward one. Coming from a non-technical background, entering the world of data was challenging. I started with curiosity, faced the difficulties of learning new concepts, and gradually developed my skills through continuous practice, self-learning, and real-world experience.",
 
-  aboutHighlights: [
-    "Advanced Excel",
-    "Power BI",
-    "Data Analysis",
-    "MIS Reporting",
-    "KPI Tracking",
-    "Dashboard Development",
-    "Business Performance Analysis",
+  "What began as a challenge became a passion. From preparing daily MIS reports and analysing business performance to handling large datasets and building interactive dashboards, every experience has taught me something valuable.",
+
+  "With hands-on experience in Advanced Excel, Power BI, data validation, reporting, KPI tracking, and business analysis, I focus on transforming raw data into meaningful insights that help businesses understand performance, identify trends, improve operations, and make informed decisions.",
+
+  "I believe MIS is much more than preparing reports or creating attractive dashboards. It is about understanding the story behind the numbers, identifying what needs attention, and providing insights that create real business value.",
+
+  "My journey is still evolving. I continue to learn, explore new technologies, improve my analytical thinking, and challenge myself to become a better data professional every day.",
+
+  "My belief is simple: Your background doesn't define your future; your willingness to learn, adapt, and grow does."
   ],
 
   /** Verified achievements shown on the home and experience pages. */
