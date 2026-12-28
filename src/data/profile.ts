@@ -90,7 +90,7 @@ aboutHighlights: [
     {
       label: "LinkedIn",
       handle: "Connect with me",
-      url: "https://www.linkedin.com/in/your-profile",
+      url: "https://www.linkedin.com/in/ritesh-jethani",
       icon: "linkedin",
     },
     {
@@ -101,7 +101,7 @@ aboutHighlights: [
     },
     {
       label: "Email",
-      handle: "your.email@example.com",
+      handle: "jethaniritesh@gmail.com",
       url: "mailto:your.email@example.com",
       icon: "mail",
     },
