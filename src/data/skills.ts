@@ -20,47 +20,32 @@ export interface Skill {
 export const skills: Skill[] = [
   {
     name: "Advanced Excel",
-    description: "Formulas, lookups and structured workbooks for reliable reporting.",
+    description: "Advanced formulas, data analysis, reporting, and interactive dashboards.",
     icon: "excel",
   },
   {
     name: "Power BI",
-    description: "Interactive reports and dashboards for business users.",
+    description: "Interactive dashboards, data visualization, and KPI reporting.",
     icon: "powerbi",
   },
   {
-    name: "Power Query",
-    description: "Cleaning, combining and shaping data from multiple sources.",
-    icon: "query",
-  },
-  {
-    name: "Pivot Tables",
-    description: "Fast summaries of large datasets by any business dimension.",
-    icon: "pivot",
-  },
-  {
-    name: "Pivot Charts",
-    description: "Dynamic charts that respond to filters and slicers.",
-    icon: "chart",
-  },
-  {
-    name: "Data Visualization",
-    description: "Choosing the right chart so the message is clear at a glance.",
+    name: "Looker Studio",
+    description: "Business intelligence dashboards and visual reporting.",
     icon: "visual",
   },
   {
-    name: "Dashboard Development",
-    description: "End-to-end dashboards, from raw data to a finished view.",
+    name: "SQL",
+    description: "Database queries, data extraction, and analysis.",
+    icon: "query",
+  },
+  {
+    name: "Tableau",
+    description: "Interactive data visualization and business dashboards.",
+    icon: "chart",
+  },
+  {
+    name: "Python",
+    description: "Data processing, analysis, and automation.",
     icon: "dashboard",
-  },
-  {
-    name: "MIS Reporting",
-    description: "Daily, periodic and ad-hoc reports for management.",
-    icon: "report",
-  },
-  {
-    name: "KPI Analysis",
-    description: "Tracking the measures that show how the business is performing.",
-    icon: "kpi",
   },
 ];
