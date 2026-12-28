@@ -100,18 +100,6 @@ aboutHighlights: [
       icon: "github",
     },
     {
-      label: "Fiverr",
-      handle: "Hire me on Fiverr",
-      url: "https://www.fiverr.com/your-profile",
-      icon: "fiverr",
-    },
-    {
-      label: "Upwork",
-      handle: "Hire me on Upwork",
-      url: "https://www.upwork.com/freelancers/your-profile",
-      icon: "upwork",
-    },
-    {
       label: "Email",
       handle: "your.email@example.com",
       url: "mailto:your.email@example.com",
