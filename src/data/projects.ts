@@ -40,7 +40,7 @@ export const projects: Project[] = [
     slug: "sales-performance-dashboard",
     title: "Sales Performance Dashboard",
     industry: "Sales",
-    tools: ["Advanced Excel", "Power BI"],
+    tools: ["Advanced Excel"],
     shortDescription:
       "An interactive dashboard for tracking sales performance across products, regions and time periods.",
     thumbnail: "",
@@ -51,10 +51,10 @@ export const projects: Project[] = [
     features: [],
     insights: [],
     recommendations: [],
-    images: [],
-    videoUrl: "",
-    githubUrl: "",
-    excelDownloadUrl: "",
+    images: [https://raw.githubusercontent.com/jethaniritesh/Sales-Performance-Dashboard/main/Screenshot%202026-12-28%20183747.png],
+    videoUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard/blob/main/Screen%20Recording%202026-12-18%20093913.mp4",
+    githubUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard",
+    excelDownloadUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard/raw/refs/heads/main/Sales_Dashboard.xlsx",
   },
   {
     slug: "hospital-analytics-dashboard",
