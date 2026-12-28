@@ -3,14 +3,11 @@ import { ArrowRight } from "lucide-react";
 
 import type { Project } from "@/data/projects";
 
-import { ProjectThumb } from "./ProjectThumb";
+
 
 export function ProjectCard({ project, index }: { project: Project; index: number }) {
   return (
     <article className="card-surface group flex h-full flex-col overflow-hidden transition-shadow hover:shadow-card-hover">
-      <div className="overflow-hidden border-b border-border">
-        <ProjectThumb src={project.thumbnail} title={project.title} variant={index} />
-      </div>
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <p className="text-xs font-semibold tracking-[0.12em] text-teal-strong uppercase">
           {project.industry}
