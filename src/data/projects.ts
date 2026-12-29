@@ -88,7 +88,12 @@ export const projects: Project[] = [
   "Monitor overdue balances regularly to improve working capital management."
       
     ],
-    images: ["https://raw.githubusercontent.com/jethaniritesh/Sales-Performance-Dashboard/main/Screenshot%202026-12-28%20183747.png"],
+    images: [
+  {
+    src: "https://raw.githubusercontent.com/jethaniritesh/Sales-Performance-Dashboard/main/Screenshot%202026-12-28%20183747.png",
+    alt: "Sales Analysis Dashboard showing regional sales, receivables, delivery performance, and employee productivity",
+  },
+    ],
     videoUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard/blob/main/Screen%20Recording%202026-12-18%20093913.mp4",
     githubUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard",
     excelDownloadUrl: "https://github.com/jethaniritesh/Sales-Performance-Dashboard/raw/refs/heads/main/Sales_Dashboard.xlsx",
