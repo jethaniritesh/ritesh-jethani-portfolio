@@ -212,7 +212,7 @@ export const projects: Project[] = [
     tools: ["Power BI", "Microsoft Excel"],
     shortDescription:
       "Interactive Power BI dashboard analyzing two years of e-commerce sales data through KPIs, charts, and dynamic filters.",
-    thumbnail: ""https://raw.githubusercontent.com/jethaniritesh/Ecommerce-Sales-Analysis/main/Screenshot%202026-12-30%20111850.png"",
+    thumbnail: "https://raw.githubusercontent.com/jethaniritesh/Ecommerce-Sales-Analysis/main/Screenshot%202026-12-30%20111850.png",
     overview: "Developed an interactive Power BI dashboard using two years of e-commerce sales data. Cleaned and prepared the dataset using Excel and created visual reports to analyze sales performance, revenue trends, and business KPIs.",
     businessProblem: "E-commerce businesses need centralized reporting to understand sales performance, monitor revenue trends, compare brand performance, and analyze customer markets.",
     objectives: [
