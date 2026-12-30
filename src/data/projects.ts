@@ -100,23 +100,57 @@ export const projects: Project[] = [
   },
   {
     slug: "hospital-analytics-dashboard",
-    title: "Hospital Analytics Dashboard",
+    title: "Healthcare Data Analysis",
     industry: "Healthcare",
-    tools: ["Advanced Excel", "Power BI"],
+    tools: ["Advanced Excel"],
     shortDescription:
-      "A dashboard that brings hospital data together to monitor patients, departments and operations.",
-    thumbnail: "",
-    overview: "",
-    businessProblem: "",
-    objectives: [],
-    kpis: [],
-    features: [],
-    insights: [],
-    recommendations: [],
-    images: [],
+      "Interactive Excel dashboard analyzing 55,000+ healthcare records, patient demographics, medical conditions, insurance coverage, and treatment costs.",
+    thumbnail: "https://raw.githubusercontent.com/jethaniritesh/Healthcare-Data-Analysis/main/Screenshot%202026-12-25%20161113.png",
+    overview: "Developed an interactive Healthcare Data Analysis Dashboard using Advanced Excel to analyze 55,000+ healthcare records covering 2019–2024. The dashboard presents patient demographics, medical conditions, insurance providers, and treatment costs through interactive visualizations.",
+    businessProblem: "Healthcare data contains information across multiple dimensions, making it difficult to identify patient trends, understand treatment costs, and monitor healthcare patterns without centralized reporting.",
+    objectives: [
+    "Analyze patient admission patterns and demographics.",
+    "Study medical conditions and patient distribution.",
+    "Compare insurance provider coverage.",
+    "Analyze treatment costs.",
+    "Support healthcare reporting and management decisions."      
+    ],
+    kpis: [
+    "Patient Admissions",
+    "Patient Age Distribution",
+    "Medical Conditions",
+    "Insurance Providers",
+    "Average Treatment Cost"      
+    ],
+    features: [
+    "Interactive Excel dashboard with 6 charts.",
+    "Analysis of 55,000+ healthcare records.",
+    "Healthcare data covering 2019–2024.",
+    "Year, Gender, and Medical Condition filters.",
+    "Patient demographic analysis.",
+    "Medical condition and treatment cost analysis."
+    ],
+    insights: [
+    "Enables comparison of patient admission patterns across different years.",
+    "Highlights differences in patient demographics and medical conditions.",
+    "Supports analysis of insurance provider distribution.",
+    "Provides visibility into treatment costs across healthcare categories."      
+    ],
+    recommendations: [
+    "Monitor patient admission trends to support resource planning.",
+    "Review treatment cost variations to identify areas requiring further analysis.",
+    "Use demographic and medical condition patterns to improve reporting.",
+    "Track insurance coverage trends to support financial planning."      
+    ],
+    images: [
+    {
+      src: "https://raw.githubusercontent.com/jethaniritesh/Healthcare-Data-Analysis/main/Screenshot%202026-12-25%20161113.png",
+      alt: "Healthcare Analytics Dashboard showing patient demographics, medical conditions, insurance providers, and treatment costs."
+    }   
+    ],
     videoUrl: "",
-    githubUrl: "",
-    excelDownloadUrl: "",
+    githubUrl: "https://github.com/jethaniritesh/Healthcare-Data-Analysis",
+    excelDownloadUrl: "https://github.com/jethaniritesh/Healthcare-Data-Analysis/raw/refs/heads/main/Hospital%20Dashboard.xlsx",
   },
   {
     slug: "supermarket-sales-dashboard",
