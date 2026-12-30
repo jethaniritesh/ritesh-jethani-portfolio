@@ -240,7 +240,7 @@ export const projects: Project[] = [
     "Enables comparison of sales performance across brands.",
     "Provides visibility into revenue trends over time.",
     "Supports analysis of sales patterns across city tiers.",
-    "Allows interactive exploration of pricing and sales data.
+    "Allows interactive exploration of pricing and sales data.",
     ],
     recommendations: [
     "Monitor brand-wise performance to identify improvement opportunities.",
