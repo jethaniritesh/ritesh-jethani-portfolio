@@ -170,6 +170,27 @@ function Index() {
       <Section className="pt-0 sm:pt-0 lg:pt-0">
         <ContactCta />
       </Section>
+      <Section id="feedback">
+  <div className="mx-auto max-w-4xl">
+    <SectionHeading
+      eyebrow="Feedback"
+      title="Share Your Feedback"
+      description="Your perspective matters! Share your thoughts on my portfolio, dashboards, or areas where I can improve."
+    />
+
+    <div className="mt-8 overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
+      <iframe
+        src="<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfh0YgveWj5eGWNQcDMQCvCgvh-zpp_JGseNT08aoTONIoB-w/viewform?embedded=true"
+        title="Portfolio Feedback Form"
+        width="100%"
+        height="650"
+        loading="lazy"
+        className="w-full border-0"
+      />
+    </div>
+  </div>
+</Section>
+      
     </>
   );
 }
