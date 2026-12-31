@@ -22,8 +22,7 @@ function AboutPage() {
     <>
       <PageHeader
         eyebrow="About me"
-        title={`${profile.name} — "My Professional Journey"}
-      
+        title="My Professional Journey"
       />
       <Section>
         <AboutBlock />
