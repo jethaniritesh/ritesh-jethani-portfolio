@@ -44,10 +44,7 @@ export function Header() {
       >
         Skip to content
       </a>
-      <div className="container-page flex h-16 items-center justify-between gap-4">
-        <Link to="/" aria-label={`${profile.name} — home`} onClick={() => setOpen(false)}>
-          <Logo />
-        </Link>
+      
 
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           {nav.map((item) => (
