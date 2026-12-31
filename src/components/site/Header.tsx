@@ -64,9 +64,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link to="/contact" className={btn({ size: "sm", className: "hidden sm:inline-flex" })}>
-            Hire Me
-          </Link>
           <button
             type="button"
             className="inline-flex size-10 items-center justify-center rounded-lg border border-border bg-card text-navy lg:hidden"
