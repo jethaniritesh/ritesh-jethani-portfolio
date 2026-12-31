@@ -109,8 +109,8 @@ function Index() {
 
       <Section id="about">
         <SectionHeading
-          eyebrow="About me"
-          title="An MIS and reporting professional focused on clear, usable insight"
+          eyebrow="ABOUT ME"
+          title="My Professional Journey"
         />
         <div className="mt-10">
           <AboutBlock />
