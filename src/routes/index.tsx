@@ -180,7 +180,7 @@ function Index() {
 
     <div className="mt-8 overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
       <iframe
-        src="<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfh0YgveWj5eGWNQcDMQCvCgvh-zpp_JGseNT08aoTONIoB-w/viewform?embedded=true"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSfh0YgveWj5eGWNQcDMQCvCgvh-zpp_JGseNT08aoTONIoB-w/viewform?embedded=true"
         title="Portfolio Feedback Form"
         width="100%"
         height="650"
