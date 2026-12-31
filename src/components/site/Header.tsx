@@ -72,7 +72,6 @@ export function Header() {
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
         </div>
-      </div>
 
       {open ? (
         <nav
