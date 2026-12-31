@@ -22,8 +22,8 @@ function AboutPage() {
     <>
       <PageHeader
         eyebrow="About me"
-        title={`${profile.name} — MIS, reporting and data analysis`}
-        description={profile.tagline}
+        title={`${profile.name} — "My Professional Journey"}
+      
       />
       <Section>
         <AboutBlock />
