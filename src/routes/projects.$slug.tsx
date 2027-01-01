@@ -2,7 +2,6 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, CircleCheck, Download, Github } from "lucide-react";
 import type { ReactNode } from "react";
 
-import { ProjectThumb } from "@/components/site/ProjectThumb";
 import { Section } from "@/components/site/Section";
 import { btn } from "@/components/site/ui";
 import { profile } from "@/data/profile";
@@ -129,10 +128,7 @@ function ProjectPage() {
               )}
             </div>
           </div>
-          <div className="min-w-0 overflow-hidden rounded-2xl border border-border shadow-card">
-            <ProjectThumb src={project.thumbnail} title={project.title} variant={index} eager />
-          </div>
-        </div>
+          
       </div>
 
       <Section>
