@@ -2,11 +2,8 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, CircleCheck, Download, Github } from "lucide-react";
 import type { ReactNode } from "react";
 
-import { ProjectThumb } from "@/components/site/ProjectThumb";
-import { ContactCta } from "@/components/site/sections";
 import { Section } from "@/components/site/Section";
 import { btn } from "@/components/site/ui";
-import { VideoPlayer } from "@/components/site/VideoPlayer";
 import { profile } from "@/data/profile";
 import { getProject, projects } from "@/data/projects";
 import { withBase } from "@/lib/paths";
