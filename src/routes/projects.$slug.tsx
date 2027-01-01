@@ -129,7 +129,7 @@ function ProjectPage() {
             </div>
           </div>
           
-      </div>
+    
 
       <Section>
         <div className="grid gap-6 lg:grid-cols-2">
