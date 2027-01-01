@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, CircleCheck, Download, Github } from "lucide-react";
 import type { ReactNode } from "react";
 
+import { ProjectThumb } from "@/components/site/ProjectThumb";
 import { Section } from "@/components/site/Section";
 import { btn } from "@/components/site/ui";
 import { profile } from "@/data/profile";
