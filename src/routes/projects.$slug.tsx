@@ -193,20 +193,7 @@ function ProjectPage() {
             Dashboard screenshots will be added soon.
           </p>
         )}
-
-        <h2 className="mt-14 text-2xl font-semibold">Dashboard video</h2>
-        <div className="mt-6 max-w-4xl">
-          <VideoPlayer
-            url={project.videoUrl}
-            title={`${project.title} walkthrough video`}
-            placeholderText="Dashboard walkthrough video coming soon."
-          />
-        </div>
-      </Section>
-
-      <Section className="pt-0 sm:pt-0 lg:pt-0">
-        <ContactCta />
-      </Section>
+    </Section>
     </article>
   );
 }
