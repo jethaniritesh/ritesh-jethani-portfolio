@@ -159,8 +159,8 @@ function Index() {
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <SectionHeading
             eyebrow="Introduction"
-            title="A quick introduction"
-            description="A short video about my background, the way I work and the kind of reporting problems I enjoy solving."
+            title="Beyond the Numbers"
+            description="Every dataset tells a story. My focus is on uncovering meaningful patterns, simplifying complex information, and turning analysis into actionable business insights."
           />
           <IntroVideo />
         </div>
