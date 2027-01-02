@@ -4,7 +4,6 @@ import { ArrowRight, Mail, UserRound } from "lucide-react";
 import {
   AboutBlock,
   AchievementsStrip,
-  ContactCta,
   IntroVideo,
   ProjectsGrid,
   ResumeButton,
@@ -167,9 +166,7 @@ function Index() {
         </div>
       </Section>
 
-      <Section className="pt-0 sm:pt-0 lg:pt-0">
-        <ContactCta />
-      </Section>
+      
       <Section id="feedback">
   <div className="mx-auto max-w-4xl">
     <SectionHeading
