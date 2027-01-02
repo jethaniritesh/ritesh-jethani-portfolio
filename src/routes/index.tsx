@@ -219,14 +219,10 @@ function Index() {
   </div>
 </Section>
       <Section id="feedback">
-  <div className="mx-auto max-w-4xl">
-    <SectionHeading
-      eyebrow="Feedback"
-      title="Share Your Feedback"
-      description="Your perspective matters! Share your thoughts on my portfolio, dashboards, or areas where I can improve."
-    />
+  <div className="mx-auto max-w-3xl">
 
-    <div className="mt-8 overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
+
+    <div className="overflow-hidden rounded-2xl border border-border bg-white">
       <iframe
         src="https://docs.google.com/forms/d/e/1FAIpQLSfh0YgveWj5eGWNQcDMQCvCgvh-zpp_JGseNT08aoTONIoB-w/viewform?embedded=true"
         title="Portfolio Feedback Form"
