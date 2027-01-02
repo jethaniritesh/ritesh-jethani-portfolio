@@ -166,7 +166,58 @@ function Index() {
         </div>
       </Section>
 
-      
+      <Section id="faq">
+  <div className="mx-auto max-w-4xl">
+    <SectionHeading
+      eyebrow="FAQs"
+      title="Frequently Asked Questions"
+      description="Great solutions begin with the right questions. Explore how I approach data challenges and deliver practical reporting solutions."
+    />
+
+    <div className="mt-8 space-y-3">
+      {[
+        {
+          question: "What types of dashboards and reports can you develop?",
+          answer:
+            "I develop Excel and Power BI dashboards for sales, healthcare, HR, and business operations, along with MIS reports and KPI tracking.",
+        },
+        {
+          question: "Can you create dashboards based on specific business requirements?",
+          answer:
+            "Yes. I customize dashboards according to business objectives, reporting requirements, KPIs, and preferred layouts.",
+        },
+        {
+          question: "Can you handle large datasets and prepare them for analysis?",
+          answer:
+            "Yes. I have experience working with datasets containing 50,000+ rows, including data cleaning, validation, and analysis using Advanced Excel.",
+        },
+        {
+          question: "Will the dashboards be interactive and editable?",
+          answer:
+            "Depending on project requirements, dashboards can include interactive charts, Pivot Tables, Slicers, and filters. Editable project files can also be provided.",
+        },
+        {
+          question: "What information is required to start a dashboard project?",
+          answer:
+            "I generally need the dataset, reporting objectives, required KPIs, and any preferred design references.",
+        },
+      ].map((faq) => (
+        <details
+          key={faq.question}
+          className="group rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/40"
+        >
+          <summary className="cursor-pointer font-semibold text-foreground">
+            {faq.question}
+          </summary>
+
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            {faq.answer}
+          </p>
+        </details>
+      ))}
+    </div>
+  </div>
+</Section>
       <Section id="feedback">
   <div className="mx-auto max-w-4xl">
     <SectionHeading
